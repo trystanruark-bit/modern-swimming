@@ -1,0 +1,16 @@
+[
+{
+  "modid": "modernswimming",
+  "name": "Modern Swimming & Crawling",
+  "description": "Faithfully backports Minecraft 1.13+ Update Aquatic swimming and 1.14+ crawling (including trapdoors, 1-block gaps, physics, hitboxes, eye height, and animations) to Minecraft 1.12.2.",
+  "version": "${version}",
+  "mcversion": "${mcversion}",
+  "url": "",
+  "updateUrl": "",
+  "authorList": ["Trystan"],
+  "credits": "Clean-room 1:1 behavioral backport of modern Minecraft swimming and crawling mechanics.",
+  "logoFile": "",
+  "screenshots": [],
+  "dependencies": []
+}
+]
